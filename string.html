@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var sname="Prince";age=19;
+        console.log(sname,age);
+        console.log(`name is ${sname} 
+        age is ${age}`)
+
+        var firstName="prince";
+        lastName="rudra"
+        console.log(firstName+lastName)//conect
+        console.log(firstName.length,lastName.length)
+
+        //one statement many var
+        var person="prince",carName="volvo",price=200;
+        console.log(person,carName,price)
+        
+        //Escape literal quotes
+        let hello="It's alright";
+        console.log(hello)
+
+        //Escape character
+        let hii="Good\"morning!!!!\"Have a good day";
+        console.log(hii)
+
+        let x="Prince";
+        console.log(typeof x)
+
+        let y=new String("Prince");
+        console.log(typeof y)
+        console.log(x==y)
+
+        //slice
+        let a="Prince😅";
+        console.log(a.slice(2))
+
+        let b="Rudra";
+        console.log(b.slice(2,5))
+
+        let c="Prince Rana";
+        console.log(c.slice(2,8))
+
+        let d="Prince 🥰 Vidhi";
+        console.log(d.slice(0,-4))
+
+        //replace()
+        let text="Good Morning!";
+        let newText=console.log(text.replace("Morning","Evening"))
+
+        let word="Good Morning";
+        let newWord=console.log(word.replace(/GOOD/i,"Great"))
+
+        //Upper and lower case
+        let text1="Hello World!";
+        let text2=console.log(text1.toUpperCase())
+        let text3=console.log(text1.toLowerCase())
+
+        //concat()
+        let word1="Hello";
+        let word2="World";
+        let word3=console.log(word1.concat(word2))
+        let word4=console.log(word1.concat(" ",word2))
+
+        //trim()
+        let text5="    Hello   ";
+        console.log(text5.trim())
+
+        //property access
+        let text6="HELLO WORLD";
+        let char=console.log(text6[8])
+
+        //split
+        let aname="Prince";
+        console.log(aname.split())
+
+        let stName="Hello world";
+        console.log(stName.indexOf("o"))
+        console.log(stName.lastIndexOf("o"))
+        console.log(stName.startsWith("H"))
+        console.log(stName.endsWith("d"))
+        console.log(stName.search("l"))
+
+
+        
+    </script>
+    
+</body>
+</html>

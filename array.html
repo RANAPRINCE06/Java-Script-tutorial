@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a=[2,3,,4];
+        a[2]
+        console.log(a[2]);
+
+        let arr=new Array(12,'Apple',new Object());
+        console.log(arr)
+        console.log(typeof(arr))
+
+        //array object
+        const person1={firstName:"John",lastName:"Doe",age:45};
+        console.log(person1.firstName)
+
+        let par='Parul'
+        console.log(par.length)
+
+        //push and pop
+        let arr1=[1,2,3];
+        arr1.push(4);
+        console.log(arr1)
+        arr1.pop();
+        console.log(arr1)
+
+        //unshift and shift
+        let arr2=[3,4,6];
+        arr2.unshift(9);
+        console.log(arr2)
+        arr2.shift()
+        console.log(arr2)
+
+        //splice for add
+        let arr3=[2,5,6,4,9];
+        console.log(arr3)
+        arr3.splice(1,3,"Hii");
+        console.log(arr3)
+
+        //splice for delete
+        let arr4=[14,2,3,5]
+        arr4.splice(1,3);
+        console.log(arr4)
+
+        //slice
+        let arr5=[1,2,5,6,4];
+        let arr6=arr5.slice(1,3);
+        console.log(arr5)
+        console.log(arr6)
+
+        //concat()
+        const arr7=["John","Peter"];
+        const arr8=["Rohan","Riya","Rohit"];
+        const arr9=["Robin","Morgan"];
+        const myChildren=arr7.concat(arr8,arr9);
+        console.log(myChildren)
+
+        //sorting
+        const fruits1=["Banana","Orange","Apple","Mango"];
+        console.log(fruits1.sort())
+        console.log(fruits1.reverse())
+
+        //arr printing
+        arr=[45,5,69,18]
+        for(let i=0;i<=arr.length;i++)
+    {
+        console.log(arr[i])
+    }
+
+    var i;
+    var emp=new Array();
+    emp[0]="Prince";
+    emp[1]="Rudra";
+    emp[2]="Dhairya";
+    for(i=0;i<emp.length;i++)
+    {
+        console.log(emp[i]+" ");
+    }
+</script>
+    
+</body>
+</html>

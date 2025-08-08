@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const d=new Date();
+        document.write(d.getFullYear());
+        document.write("<br>")
+        document.write(d.getMonth());
+        document.write("<br>")
+        document.write(d.getDate());
+        document.write("<br>")
+        document.write(d.getHours());
+        document.write("<br>")
+        document.write(d.getMinutes());
+        document.write("<br>")
+        document.write(d.getSeconds());
+        document.write("<br>")
+        document.write(d.getMilliseconds());
+        document.write("<br>")
+        document.write(d.getTime());
+        document.write("<br>")
+        document.write(d.getDay());
+        document.write("<br>")
+        document.write(Date.now());
+        document.write("<br>")
+
+        d.setFullYear(2025,2,20)
+        document.write(d);
+        
+        var date=new Date();
+        var day=date.getDate();
+        var month=date.getMonth()+1;
+        var year=date.getFullYear();
+        document.write("<br>Date is:"+day+"/"+month+"/"+year);
+
+     
+
+
+    </script>
+    
+</body>
+</html>

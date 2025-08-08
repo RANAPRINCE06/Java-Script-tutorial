@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>State Bank of India</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #001f3f;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 50px;
+            display: none;
+        }
+
+        input {
+            padding: 12px;
+            width: 260px;
+            margin: 10px;
+            border: 2px solid #FFD700;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: #FFD700;
+            color: #001f3f;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #FFC300;
+        }
+    </style>
+</head>
+<body>
+
+<h1>State Bank of India</h1>
+
+<!-- Phone Number Login -->
+<div id="login-section">
+    <h2>Enter Your Phone Number</h2>
+    <input type="tel" id="phoneNumber" placeholder="Enter your phone number" />
+    <br>
+    <button onclick="verifyPhone()">Proceed to Banking</button>
+</div>
+
+<!-- Banking Dashboard (Initially Hidden) -->
+<div class="container" id="bankingApp">
+    <h2>Welcome to SBI Banking</h2>
+    <p>Your current balance: ₹<span id="balance">5000</span></p>
+
+    <h3>Make a Transaction</h3>
+    <input type="number" id="transactionAmount" placeholder="Enter amount" />
+    <br>
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+    <p id="error" class="error"></p>
+</div>
+
+<script>
+    let balance = 5000; // Initial balance
+
+    function verifyPhone() {
+        let phone = document.getElementById("phoneNumber").value;
+
+        if (!phone.match(/^\d{10}$/)) {
+            alert("Please enter a valid 10-digit phone number.");
+            return;
+        }
+
+        // If phone number is valid, show banking section
+        document.getElementById("login-section").style.display = "none";
+        document.getElementById("bankingApp").style.display = "block";
+    }
+
+    function updateBalance() {
+        document.getElementById("balance").innerText = balance;
+    }
+
+    function deposit() {
+        if (!confirm("Do you want to proceed with the deposit?")) return;
+
+        let amount = parseFloat(document.getElementById("transactionAmount").value);
+        if (isNaN(amount) || amount <= 0) {
+            alert("Please enter a valid amount greater than 0.");
+            return;
+        }
+
+        balance += amount;
+        updateBalance();
+        alert("You have successfully deposited ₹" + amount);
+        setTimeout(() => { alert("Thank you for visiting the site!"); }, 1000);
+    }
+
+    function withdraw() {
+        if (!confirm("Do you want to proceed with the withdrawal?")) return;
+
+        let amount = parseFloat(document.getElementById("transactionAmount").value);
+        if (isNaN(amount) || amount <= 0) {
+            alert("Please enter a valid amount greater than 0.");
+            return;
+        }
+        if (amount > balance) {
+            alert("Insufficient balance.");
+            return;
+        }
+
+        balance -= amount;
+        updateBalance();
+        alert("You have successfully withdrawn ₹" + amount);
+        setTimeout(() => { alert("Thank you for visiting the site!"); }, 1000);
+    }
+</script>
+
+</body>
+</html>
+
+

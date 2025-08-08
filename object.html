@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //using literal
+        var fruits={
+            'apple':'red',
+            'mango':'yellow',
+            'guava':'green'
+        }
+        console.log(fruits['mango'])
+
+        //object inside object
+        let person={
+            name:'Prince',
+            tech:'JS',
+            laptop:{
+                cpu:'i7',
+                ram:'16GB',
+                brand:'Hp'
+            }
+        }
+        console.log(person)
+        console.log(person.tech)
+        console.log(person.laptop.brand)
+        console.log(person.laptop.brand.length)
+
+        //to delete properties(laptop)
+        delete person.tech
+        console.log(person)
+
+        //using new keyword
+        let person1=new Object();
+        person1.name="Prince"
+        person1.age=18;
+        console.log(person1)
+
+        //create a constant array
+        const cars=["Saab","Volvo","BMW"];
+        cars[0]="Toyota";
+        car.push("Audi");
+
+        //create an object
+        con
+    </script>
+    
+</body>
+</html>

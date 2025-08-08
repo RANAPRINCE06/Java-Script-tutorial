@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Unary
+        //post prefix
+        a=10;
+        a++;
+        console.log(typeof a)
+
+        b=12;
+        console.log(typeof ++b);
+
+        c=5;
+        console.log(typeof c--);
+        console.log(typeof c);
+
+        //pre
+        d=4;
+        console.log(typeof --d);
+
+        //Arithmatic
+        console.log(typeof "a+b:"+(100+5));
+        console.log(typeof "a/b:"+(10/5));
+        console.log(typeof "a%b:"+(10%5));
+        console.log(typeof "a**b:"+(10**5));
+
+        let x="100";
+        let y="10";
+        let z1=x/y;
+        let z2=x*y;
+        let z3=x-y;
+        let z4=x+y;
+        console.log(typeof z1,z2,z3,z4)
+
+        //toExponentialconsole.log(typeof )
+        let f=9.656;
+        console.log(typeof f.toExponential(2));
+        console.log(typeof f.toExponential(4));
+        console.log(typeof f.toExponential(5));
+
+        //toFixedconsole.log(typeof )
+        let m=8.364;
+        console.log(typeof m.toFixed(0));
+        console.log(typeof m.toFixed(2));
+        console.log(typeof m.toFixed(4));
+
+        //Number properties
+        //max value
+        console.log(typeof Number.MAX_VALUE);
+        
+        //min vaule
+        console.log(typeof Number.MIN_VALUE);
+
+        //assignment 
+        var a=5;
+        var b=3;
+        var c=8;
+        a=a+10;
+        b=b-2;
+        c=c*5;
+        a=a/5;
+        console.log(typeof a,b,c,a)
+
+        //shift 
+        var a=4,b=6;
+        console.log(typeof "a<<b:"+(a<<b));
+        console.log(typeof "a>>b:"+(a>>b));
+
+        //relational 
+        console.log(typeof NaN==NaN)
+        console.log(typeof NaN===NaN)
+        console.log(typeof +0==-0)
+        console.log(typeof +0===-0)
+
+        //type conversion or coercion
+        console.log(typeof +0===-0)
+        console.log(typeof Object.is(+0,-0))
+        console.log(typeof NaN===NaN)
+        console.log(typeof Object.is(NaN,NaN))
+
+        console.log(typeof '2=="2": '+ (2=="2"));
+        console.log(typeof '2==="2" : '+ (2==="2"));
+        console.log(typeof '2!="2" : '+ (2!="2"));
+        console.log(typeof '2!=="2" : '+ (2!=="2"));
+        console.log(typeof '2>"2" : '+ (2>"2"));
+        console.log(typeof '2>="2" : '+ (2>="2"));
+        console.log(typeof '2<"2" : '+ (2<"2"));
+        console.log(typeof '2<="2" : '+ (2<="2"));
+
+        //Bitwise 
+        var a=8,b=2;
+        console.log(typeof 'a&b:'+(a&b));  
+        console.log(typeof 'a|b:'+(a|b));        
+        console.log(typeof 'a^b:'+(a^b));    
+        console.log(typeof '~a:'+(~a)); 
+        
+        //logical
+        var a=true, b=false;
+        console.log(typeof 'a&&b:'+(a&&b));
+        console.log(typeof 'a||b:'+(a||b));
+        console.log(typeof '!a:'+(!a));
+
+        //ternary
+        var a=2;
+        console.log(typeof 'a=2:'+(a=2));
+        console.log(typeof (a==2)?console.log(typeof "ok"):console.log(typeof "not ok"));
+
+        //special
+        console.log(typeof "john")
+        console.log(typeof 3.14)
+        console.log(typeof NaN)
+        console.log(typeof false)
+        console.log(typeof [1,2,3,4])
+        console.log(typeof {name:'john',age:35})
+        console.log(typeof new Date())
+        console.log(typeof function(){})
+        console.log(typeof myCar)
+        console.log(typeof null)
+        
+
+    </script>
+
+    
+</body>
+</html>

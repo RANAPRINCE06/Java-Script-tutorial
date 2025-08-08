@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //for
+        for(var i=0;i<5;i++)
+    {
+        console.log("parul");
+    }
+
+    //for in
+    let car={name:"Volvo",model:360,color:"White"}
+    for(let x in car)
+    {
+        console.log(car)
+        console.log(car[x])
+    }
+
+    let person={
+        name:"Prince",
+        tech:"JS",
+        laptop:{
+            cpu:"i7",
+            ram:"16 GB",
+            brand:"Hp"
+        }
+    }
+    for(let key in person)
+    {
+        console.log(key,person[key])
+    }
+    for(let key in person.laptop)
+    {
+        console.log(key,person.laptop[key])
+    }
+
+    const numbers=[44,8,36];
+    let txt=" ";
+    for(let x in numbers){
+        console.log(txt=numbers[x]);
+    }
+
+    //for each
+    let fruits = ['apple', 'orange', 'mango']
+		console.log(fruits.forEach(item => console.log(item)))
+
+    //for of
+    let fruits1=["apple","orange","mango"]
+    for(items of fruits)
+    {
+        console.log(items)
+    }
+
+    //while
+    let k=1;
+    while(k<=10){
+        console.log(k);
+        k++;
+    }
+
+    //do while
+    let x=15;
+    do{
+        console.log(x)
+        x++;
+    }
+    while(x<6)
+
+    //break
+    for(let g=0;g<10;g++) 
+    {
+        if(g===3) 
+        {
+            break;
+         }
+       console.log(text1="The number is "+g)
+    }
+
+    //continue
+    for(let t=0;t<10;t++)
+     {if(t===3)
+         {continue; }
+        console.log(text2="The number is "+t)
+        }
+
+
+
+
+    </script>
+
+  
+</body>
+</html>
